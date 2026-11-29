@@ -750,5 +750,36 @@
    ["BetaNews: OpenAI fixes GPT-6.2 billing error, so Astra and Sol users hit caps sooner", "https://betanews.com/article/gpt-6-2-billing-fix-astra-sol/"],
    ["Decrypt: OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse", "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse"]
   ]
+ },
+ {
+  "date": "2026-11-27",
+  "slug": "uae-fedai-17-partners-80000-staff-training",
+  "tag": {"ar": "حكومات ومنطقة الخليج", "en": "Government and Gulf"},
+  "ar": {
+   "title": "الإمارات تعلن أول 17 شريكاً في منظومة FedAI الحكومية وتبدأ تدريب أكثر من 80 ألف موظف اتحادي على الذكاء الاصطناعي المساعد",
+   "desc": "أعلنت حكومة الإمارات أول 17 شريكاً في منصة FedAI الاتحادية، وشراكات مع 9 شركات لتدريب أكثر من 80 ألف موظف حكومي.",
+   "body": [
+    "أعلنت حكومة الإمارات يوم الجمعة 27 نوفمبر 2026 الدفعة الأولى من شركاء المنظومة الوطنية للذكاء الاصطناعي المساعد FedAI، بحضور الشيخ حمدان بن محمد بن راشد آل مكتوم، بحسب وكالة أنباء الإمارات. FedAI منصة موحدة تتيح للجهات الاتحادية تطوير حلول الذكاء الاصطناعي المساعد وتشغيلها في بيئة آمنة وسيادية. الشركاء السبعة عشر هم: G42 و Inception42 و Presight و Core42 و اتصالات و du و Moro Hub و Microsoft و AWS و Google Cloud و Oracle و IBM و Cohere و SAAL و Open Innovation و Arabic.AI و EDC. ويذكر بيان الوكالة أن المنظومة ستوفر استضافة سيادية للنماذج المفتوحة، وبوابة موحدة باسم AI Gateway للمزودين والحلول المعتمدة، وبيئة تقنية مشتركة بين الجهات، مع رفع كفاءة المشتريات الحكومية. لم يُعلن دور كل شريك ولا قيمة أي عقد ولا موعد تشغيل محدد.",
+    "في اليوم نفسه، وبحضور الشيخ منصور بن زايد آل نهيان، أطلقت الحكومة شراكات مع تسع شركات لتدريب أكثر من 80 ألف موظف في الحكومة الاتحادية على الذكاء الاصطناعي المساعد: اتصالات و Inception42 و Presight و AI71 و Microsoft و Google Cloud و Oracle و Amazon Web Services و Accenture. التدريب متعدد المستويات ويشمل دورات متخصصة وورش عمل ومنصة رقمية للتعلم. الخطوتان تخدمان هدفاً معلناً: تحويل 50% من قطاعات الحكومة الاتحادية وخدماتها وعملياتها إلى العمل بالذكاء الاصطناعي المساعد خلال عامين. بعض التغطيات الإنجليزية تصف الرقم بأنه «نحو النصف». ولم تذكر المصادر التي راجعناها آلية لانضمام شركات أخرى، لكن وصف المجموعة بأنها «الدفعة الأولى» يوحي بدفعات لاحقة."
+   ],
+   "biz": "إذا كانت شركتك تتعامل مع جهات اتحادية في الإمارات، توقّع أن تتغير طريقة تقديم الخدمات والمعاملات خلال العامين المقبلين، وأن يصبح جزء منها عبر وكلاء آليين بدل النماذج الورقية والبوابات التقليدية. وإذا كنت تبيع حلولاً تقنية للحكومة، فالإشارة واضحة: الشراء يتجه إلى قناة موحدة لمزودين معتمدين، ومعايير الاستضافة السيادية ستكون شرطاً لا ميزة إضافية. لا توجد حتى الآن تفاصيل عن شروط الاعتماد أو مواعيد التطبيق، فتابع الإعلانات الرسمية قبل بناء أي خطة عليها."
+  },
+  "en": {
+   "title": "UAE names the first 17 partners of its FedAI government platform and starts training more than 80,000 federal staff in agentic AI",
+   "desc": "The UAE government named the first 17 partners of its federal FedAI platform, plus nine firms that will train more than 80,000 government employees.",
+   "body": [
+    "On Friday 27 November 2026 the UAE government announced the first group of partners in FedAI, its National Integrated Agentic AI Ecosystem, in the presence of Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, according to the Emirates News Agency (WAM). FedAI is a single platform on which federal entities build and run agentic AI solutions in a secure, sovereign environment. The 17 partners are G42, Inception42, Presight, Core42, Etisalat, du, Moro Hub, Microsoft, AWS, Google Cloud, Oracle, IBM, Cohere, SAAL, Open Innovation, Arabic.AI and EDC. The WAM statement says the ecosystem will offer sovereign hosting for open models, a single entry point called AI Gateway for approved vendors and solutions, and a shared technical environment across entities, and that it should make government procurement more efficient. No individual partner roles, contract values or go-live dates were given.",
+    "On the same day, in the presence of Sheikh Mansour bin Zayed Al Nahyan, the government launched partnerships with nine companies to train more than 80,000 federal government employees in agentic AI: Etisalat, Inception42, Presight, AI71, Microsoft, Google Cloud, Oracle, Amazon Web Services and Accenture. The training runs at several levels and includes specialised courses, workshops and a digital learning platform. Both moves serve a stated target: shifting 50% of federal government sectors, services and processes to agentic AI within two years. Some English coverage words this as nearly half. The sources we reviewed describe no route for other companies to join, though calling this the first group suggests more will follow."
+   ],
+   "biz": "If your company deals with UAE federal entities, expect the way services and transactions are delivered to change over the next two years, with part of it handled by automated agents instead of forms and conventional portals. If you sell technology to government, the signal is clear: buying is moving toward a single channel of approved vendors, and sovereign hosting will be a requirement, not a bonus. There are no details yet on approval criteria or rollout dates, so watch the official announcements before building a plan on this."
+  },
+  "sources": [
+   ["WAM via UrduPoint (Arabic): UAE government announces first batch of partners in the agentic AI ecosystem", "https://www.urdupoint.com/arabic/story/2299381.html"],
+   ["WAM via UrduPoint (Arabic): UAE government launches partnerships to build government staff capabilities in agentic AI", "https://www.urdupoint.com/arabic/story/2299473.html"],
+   ["Sharjah24 (Arabic): UAE announces first batch of partners in the agentic AI ecosystem", "https://sharjah24.ae/ar/Articles/2026/11/27/AL023"],
+   ["The National: Sheikh Hamdan oversees expansion of government AI ecosystem as 17 partners join", "https://www.thenationalnews.com/news/uae/2026/11/27/sheikh-hamdan-oversees-expansion-of-government-ai-ecosystem-as-17-partners-join/"],
+   ["Wamda: Arabic.AI joins UAE government's FedAI ecosystem as founding partner", "https://www.wamda.com/2026/11/arabicai-joins-uae-governments-fedai-ecosystem-founding-partner"],
+   ["N Globe: UAE launches national agentic AI project as nine tech firms train 80,000 civil servants", "https://nglobenews.com/en/article/uae-national-agentic-ai-project-80000-workers-2026-11-27"]
+  ]
  }
 ]
