@@ -781,5 +781,35 @@
    ["Wamda: Arabic.AI joins UAE government's FedAI ecosystem as founding partner", "https://www.wamda.com/2026/11/arabicai-joins-uae-governments-fedai-ecosystem-founding-partner"],
    ["N Globe: UAE launches national agentic AI project as nine tech firms train 80,000 civil servants", "https://nglobenews.com/en/article/uae-national-agentic-ai-project-80000-workers-2026-11-27"]
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "slug": "black-friday-ai-shoppers-adobe-stripe-data",
+  "tag": {"ar": "تجارة إلكترونية", "en": "E-commerce"},
+  "ar": {
+   "title": "بيانات Black Friday: زوار المتاجر القادمون من مساعدات الذكاء الاصطناعي يشترون بمعدل أعلى 68% بحسب Adobe، و Stripe تسجل رقماً قياسياً لمشتريات الوكلاء",
+   "desc": "Adobe: زيارات المتاجر الأمريكية القادمة من مساعدات الذكاء الاصطناعي تحولت إلى مشتريات بمعدل أعلى 68% يوم Black Friday.",
+   "body": [
+    "نشرت Adobe Analytics يوم 28 نوفمبر 2026 أرقامها عن Black Friday (الجمعة 27 نوفمبر) في الولايات المتحدة: بلغ الإنفاق عبر الإنترنت 13.1 مليار دولار، بزيادة 11.1% عن العام الماضي وأعلى من توقعها البالغ نحو 12.9 مليار. الأهم لأصحاب المتاجر هو ما يخص الذكاء الاصطناعي: الزيارات التي وصلت إلى مواقع التجزئة من خدمات المحادثة والمتصفحات المعتمدة على الذكاء الاصطناعي تحولت إلى مشتريات بمعدل أعلى 68% من بقية الزيارات مثل وسائل التواصل والإعلانات المدفوعة في البحث، مقابل 38% في العام الماضي. والإيراد من كل زيارة كان أعلى 126% (74% قبل عام)، وحجم هذه الزيارات تضاعف خلال سنة. لكن Adobe لا تفصح عن حصة هذه الزيارات من الإجمالي، والتغطيات تصفها بأنها ما زالت صغيرة. الأرقام تخص المتاجر الأمريكية فقط، ولا تشمل المساعدات المدمجة داخل تطبيقات المتاجر نفسها.",
+    "في اليوم نفسه نشر Ernie Tedeschi، كبير الاقتصاديين في Stripe، بيانات عن المشتريات التي ينفذها وكلاء الذكاء الاصطناعي نيابة عن المتسوقين عبر محفظة Link. بحسب التغطيات التي راجعناها، كان Black Friday أكثر الأيام نشاطاً حتى الآن: حجم المعاملات أعلى 36% من الرقم القياسي السابق المسجل يوم 25 نوفمبر، والإنفاق أعلى 95% وعدد المشتريات أعلى 71% مقارنة بالجمعة السابقة 20 نوفمبر. نحو ثلث المتسوقين استخدموا وكيلاً للشراء لأول مرة، وتصدرت التجزئة فئات الإنفاق بحصة تعادل ضعف متوسطها في أكتوبر، وتراوحت قيمة المشتريات بين نحو دولار واحد وأكثر من 10,000 دولار. كل هذه نسب مئوية: Stripe لم تعلن مبالغ ولا أعداداً مطلقة، ووصف Tedeschi البيانات بأنها شريحة واحدة من معاملات الوكلاء لدى الشركة. لم نتمكن من فتح منشوره الأصلي ولا تقرير Adobe الأصلي، فاعتمدنا على أكثر من تغطية متطابقة الأرقام."
+   ],
+   "biz": "الأرقام أمريكية ولا توجد بيانات مماثلة منشورة عن أسواق الخليج أو الأردن أو مصر، فلا تبنِ عليها توقعات مبيعات. الإشارة العملية أن من يصل إلى متجرك بعد سؤال مساعد ذكاء اصطناعي يكون أقرب إلى قرار الشراء، وأن حجم هذه القناة ما زال صغيراً. خطوتان بلا تكلفة تذكر: راجع في تحليلات موقعك الزيارات القادمة من ChatGPT و Gemini و Perplexity، وتأكد أن صفحات منتجاتك تعرض السعر والتوفر والمواصفات وسياسة الإرجاع كنص واضح تستطيع هذه المساعدات قراءته."
+  },
+  "en": {
+   "title": "Black Friday data: shoppers arriving from AI assistants converted 68% better, Adobe says, and Stripe logs a record day for purchases made by AI agents",
+   "desc": "Adobe says visits to US stores from AI assistants converted 68% better on Black Friday, and Stripe reports a record day for agent purchases.",
+   "body": [
+    "On 28 November 2026 Adobe Analytics published its figures for Black Friday (Friday 27 November) in the United States: online spending reached $13.1 billion, up 11.1% on last year and above its forecast of about $12.9 billion. The part that matters to store owners is the AI data. Visits that reached retail sites from AI chat services and AI browsers converted to purchases 68% better than other traffic such as social media and paid search, against 38% a year earlier. Revenue per visit was 126% higher (74% a year ago), and the volume of these visits doubled in a year. Adobe does not disclose what share of all visits they represent, and coverage describes it as still small. The figures cover US retail sites only and leave out assistants built into retailers' own apps.",
+    "The same day Ernie Tedeschi, chief economist at Stripe, posted data on purchases that AI agents complete on behalf of shoppers through the Link wallet. According to the coverage we reviewed, Black Friday was the busiest day so far: transaction volume was 36% above the previous record set on 25 November, while spending was up 95% and the number of purchases up 71% compared with the previous Friday, 20 November. About a third of shoppers were using an agent to buy for the first time, retail was the top spending category at twice its October average share, and purchases ranged from about $1 to more than $10,000. All of these are percentages: Stripe gave no amounts or absolute counts, and Tedeschi described the data as one slice of the company's agent transactions. We could not open his original post or Adobe's own report, so we relied on several reports whose figures match."
+   ],
+   "biz": "These are US numbers and no comparable data has been published for the Gulf, Jordan or Egypt, so do not build a sales forecast on them. The practical signal is that someone who lands on your store after asking an AI assistant is closer to a buying decision, and that this channel is still small. Two steps that cost almost nothing: check your site analytics for visits coming from ChatGPT, Gemini and Perplexity, and make sure your product pages show price, availability, specifications and return policy as plain text these assistants can read."
+  },
+  "sources": [
+   ["CMSWire: Adobe Black Friday data shows chatbot shoppers outbuy everyone else", "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"],
+   ["Marketing Newsroom: Black Friday online spend hit $13.1bn, AI visits doubled", "https://marketingnewsroom.com/ecommerce/us-black-friday-online-spend-adobe-ai-traffic/"],
+   ["The Decoder: Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows", "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"],
+   ["Sulat: Stripe: Black Friday set a record for agent spending on Link", "https://news.sulat.com/2026/11/29/stripe-link-agent-black-friday/"],
+   ["Chip Dispatch: AI shopping agents set records on Black Friday", "https://chipdispatch.com/articles/ai-shopping-agents-hit-record-volume-on-black-friday-stripe-data-shows"]
+  ]
  }
 ]
