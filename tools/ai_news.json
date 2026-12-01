@@ -811,5 +811,49 @@
    ["Sulat: Stripe: Black Friday set a record for agent spending on Link", "https://news.sulat.com/2026/11/29/stripe-link-agent-black-friday/"],
    ["Chip Dispatch: AI shopping agents set records on Black Friday", "https://chipdispatch.com/articles/ai-shopping-agents-hit-record-volume-on-black-friday-stripe-data-shows"]
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "aws-quick-docs-sheets-slides-office-apps",
+  "tag": {
+   "ar": "أدوات العمل",
+   "en": "Work tools"
+  },
+  "ar": {
+   "title": "AWS تعلن Quick Docs و Quick Sheets و Quick Slides: تطبيقات مكتبية يعمل فيها وكيل الذكاء الاصطناعي داخل الملف نفسه مع الموظفين",
+   "desc": "AWS تضيف إلى Quick تطبيقات للمستندات والجداول والعروض يعدّل فيها الوكيل بجانب الموظف، والمعاينة تبدأ في ديسمبر 2026.",
+   "body": [
+    "أعلنت AWS يوم 30 نوفمبر 2026، مع انطلاق مؤتمر re:Invent، ثلاثة تطبيقات جديدة داخل مساعد العمل AWS Quick: Quick Docs للمستندات، و Quick Sheets للجداول، و Quick Slides للعروض. الفكرة أن الوكيل يعمل في الملف نفسه مع الموظفين: له مؤشر ظاهر يبيّن أين يعمل، ويقترح تعديلات تظهر كتغييرات متتبَّعة يقبلها الإنسان أو يرفضها، ويترك تعليقات ويرد عليها، ويستطيع تحديث الأرقام من التطبيقات المتصلة مثل نظام إدارة العملاء بعد موافقة المستخدم. تقول AWS إن Quick Sheets يدعم أكثر من 500 دالة مع الجداول المحورية، وإن الملفات تُستورد وتُصدَّر بصيغ Word و Excel و PowerPoint. تبدأ معاينة Quick Docs في ديسمبر 2026، ويتبعها Quick Sheets و Quick Slides في يناير 2027.",
+    "بحسب التغطيات التي قرأناها، التطبيقات مشمولة في خطط Quick الحالية بلا سعر منفصل، وتذكر GeekWire أن Quick طُرح بسعر 20 دولاراً للمستخدم شهرياً لخطة Professional و 40 دولاراً لخطة Enterprise. أعلنت AWS كذلك، بصيغة معاينة، وكلاء وموصلات جاهزة لسبعة قطاعات منها الخدمات المالية والقانون والنفط والغاز والاتصالات، ووضعاً صوتياً، وربطاً مع أداة البرمجة Kiro. نقاط الحذر واضحة: كل هذا معاينة وليس إصداراً نهائياً، ولم تحدد AWS الدول المشمولة، ولم نجد أي ذكر لدعم اللغة العربية، والتوافق مع ملفات Excel المعقدة لم يُختبر بعد بشكل مستقل. محلل في Gartner نقلت عنه GeekWire و The Next Web يرى أن الشركات الكبيرة لن تستبدل Microsoft 365 أو Google Workspace قريباً وأن الشركات الصغيرة قد تكون أقرب إلى التجربة، وتذكّر التغطيات بأن AWS أوقفت سابقاً خدمات مكتبية مثل WorkDocs و Chime. لم نتمكن من فتح إعلان AWS الأصلي، فاعتمدنا على أربع تغطيات متطابقة في الأساسيات."
+   ],
+   "biz": "لا داعي لتغيير أدوات شركتك الآن: المنتج في مرحلة المعاينة، ودعم العربية والاتجاه من اليمين إلى اليسار وتوفره في بلدك غير مؤكدة. إن كانت شركتك تستخدم AWS Quick فعلاً، جرّب Quick Docs على مستند حقيقي بالعربية وعلى ملف Excel من ملفاتك وتحقق من سلامة التنسيق والمعادلات بعد الاستيراد والتصدير. الفائدة الأوسع أن المنافسة بين AWS و Microsoft و Google على أدوات المكتب المدعومة بالوكلاء تشتد، وهذا يمنحك مجالاً أفضل للمقارنة عند تجديد اشتراكاتك."
+  },
+  "en": {
+   "title": "AWS announces Quick Docs, Quick Sheets and Quick Slides: office apps where an AI agent works in the same file as your staff",
+   "desc": "AWS adds document, spreadsheet and presentation apps to Quick where an agent edits alongside people. Preview starts in December 2026.",
+   "body": [
+    "On 30 November 2026, as its re:Invent conference opened, AWS announced three new apps inside its AWS Quick work assistant: Quick Docs for documents, Quick Sheets for spreadsheets and Quick Slides for presentations. The idea is that the agent works in the same file as people. It has a visible cursor showing where it is working, proposes edits as tracked changes that a person accepts or rejects, leaves and answers comments, and can refresh figures from connected apps such as a CRM once the user approves. AWS says Quick Sheets supports more than 500 functions plus pivot tables, and that files can be imported from and exported to Word, Excel and PowerPoint formats. Quick Docs enters preview in December 2026, with Quick Sheets and Quick Slides following in January 2027.",
+    "According to the coverage we read, the apps are included in existing Quick plans with no separate price, and GeekWire notes that Quick launched at $20 per user per month for Professional and $40 for Enterprise. AWS also announced, in preview, ready-made agents and connectors for seven industries including financial services, legal, oil and gas and telecommunications, a voice mode, and a link to its Kiro coding tool. The cautions are clear: all of this is preview rather than a finished release, AWS has not said which countries are covered, we found no mention of Arabic support, and compatibility with complex Excel workbooks has not been tested independently. A Gartner analyst quoted by GeekWire and The Next Web expects large companies not to replace Microsoft 365 or Google Workspace soon, while small businesses may be more open to trying it, and the coverage recalls that AWS has previously shut down office services such as WorkDocs and Chime. We could not open AWS's own announcement, so we relied on four reports that agree on the essentials."
+   ],
+   "biz": "There is no reason to change your company's tools now: the product is in preview, and Arabic support, right-to-left layout and availability in your country are all unconfirmed. If your company already uses AWS Quick, try Quick Docs on a real Arabic document and on one of your own Excel files, and check that formatting and formulas survive import and export. The wider benefit is that competition between AWS, Microsoft and Google over agent-powered office tools is heating up, which gives you more room to compare when your subscriptions come up for renewal."
+  },
+  "sources": [
+   [
+    "GeekWire: Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+    "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/"
+   ],
+   [
+    "The Next Web: AWS launches Quick Docs, Sheets and Slides to rival Microsoft and Google",
+    "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace"
+   ],
+   [
+    "iTWire: AWS re:Invent 2026: Project C2 hunts one-in-a-million bugs with maths, and Quick takes aim at Office",
+    "https://itwire.com/business-it-news/data/aws-re-invent-2026-project-c2-hunts-one-in-a-million-bugs-with-maths-and-quick-takes-aim-at-office"
+   ],
+   [
+    "tbreak: AWS Quick Docs, Sheets and Slides take on Microsoft 365",
+    "https://tbreak.com/aws-quick-docs-sheets-slides-microsoft-google/"
+   ]
+  ]
  }
 ]
