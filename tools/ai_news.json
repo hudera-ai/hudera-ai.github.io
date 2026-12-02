@@ -855,5 +855,41 @@
     "https://tbreak.com/aws-quick-docs-sheets-slides-microsoft-google/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "amazon-ergo-open-weights-model-bedrock-pricing",
+  "tag": {
+   "ar": "نماذج جديدة",
+   "en": "New models"
+  },
+  "ar": {
+   "title": "Amazon تطلق Ergo: نموذج بأوزان مفتوحة للبرمجة والوكلاء بسعر دولار واحد للإدخال و 3 دولارات للإخراج لكل مليون رمز",
+   "desc": "Amazon تطرح نموذج Ergo بأوزان مفتوحة على Bedrock بسعر 1 دولار للإدخال و 3 دولارات للإخراج لكل مليون رمز، وأرقام السرعة من اختباراتها هي.",
+   "body": [
+    "أعلنت AWS يوم 1 ديسمبر 2026، خلال مؤتمر re:Invent، نموذج Amazon Ergo، وهو نموذج استدلال بأوزان مفتوحة موجّه لهندسة البرمجيات وعمل الوكلاء. النموذج متاح الآن بشكل عام على Amazon Bedrock بسعر دولار واحد لكل مليون رمز إدخال و 3 دولارات لكل مليون رمز إخراج، وتقول AWS إنه يولّد أكثر من 400 رمز في الثانية. هناك أيضاً وضع Turbo يصل إلى 2,200 رمز في الثانية على شريحة جديدة اسمها Trainium3SR، لكنه في معاينة محدودة ولم يُعلن سعره بعد. يمكن تنزيل الأوزان وتشغيلها على بنيتك الخاصة أو تخصيص النموذج عبر SageMaker AI. بحسب VentureBeat، حجم النموذج 1.1 تريليون معامل، ونافذة السياق مليون رمز، والأوزان منشورة على Hugging Face وأصغر نسخة منها تبلغ 626 غيغابايت.",
+    "نقاط الحذر: تقول AWS إن Ergo جاء أولاً بين النماذج مفتوحة الأوزان التي اختبرتها، وإنه أسرع 3.5 مرة من Claude Opus 5.5 بعُشر التكلفة، وهذه كلها أرقام من اختبارات الشركة نفسها. تذكر VentureBeat أن Artificial Analysis لم يكن قد أضاف النموذج إلى مؤشره يوم الإطلاق، وأن بطاقة النموذج تقرّ بأنه نصي فقط ولا يقرأ الصور، وبأن دقته من المحاولة الأولى أقل من أقوى النماذج المغلقة. الترخيص خاص وليس مفتوح المصدر بالمعنى المتعارف عليه بحسب VentureBeat: الاستخدام الداخلي ودمج النموذج في منتجك مسموحان، أما من يبيع استضافة النماذج كخدمة وتتجاوز إيراداته 20 مليون دولار سنوياً فيحتاج إلى اتفاق منفصل مع Amazon، وتشترط سياسة الاستخدام إشرافاً بشرياً على القرارات المؤثرة مثل التوظيف والائتمان. لم نجد في المصدرين أي ذكر لأداء النموذج بالعربية ولا لمناطق Bedrock التي يتوفر فيها."
+   ],
+   "biz": "إن كانت شركتك تشغّل وكلاء برمجة أو مهام نصية بحجم كبير عبر AWS، فالسعر يستحق تجربة: شغّل Ergo والنموذج الذي تستخدمه الآن على المهمة نفسها وقارن تكلفة المهمة كاملة وجودة النتيجة، لا سعر المليون رمز فقط. تشغيل الأوزان محلياً ليس واقعياً لمعظم الشركات الصغيرة والمتوسطة، فأصغر نسخة حجمها 626 غيغابايت وتحتاج عتاداً كبيراً. قبل الاعتماد عليه اختبره على نصوص عربية من عملك، وتأكد من منطقة Bedrock التي يعمل فيها إن كان مكان معالجة البيانات مهماً لك."
+  },
+  "en": {
+   "title": "Amazon launches Ergo, an open-weights model for coding and agents at $1 input and $3 output per million tokens",
+   "desc": "Amazon's Ergo is an open-weights model on Bedrock at $1 input and $3 output per million tokens. The speed and cost claims are Amazon's own.",
+   "body": [
+    "On 1 December 2026, at its re:Invent conference, AWS announced Amazon Ergo, an open-weights reasoning model aimed at software engineering and agent work. It is generally available now on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, and AWS says it generates more than 400 tokens per second. There is also a Turbo mode that reaches 2,200 tokens per second on a new chip called Trainium3SR, but it is in limited preview and has no announced price yet. The weights can be downloaded and run on your own infrastructure, or the model can be customised through SageMaker AI. According to VentureBeat, the model has 1.1 trillion parameters and a one-million-token context window, and the weights are published on Hugging Face, where the smallest version is 626 GB.",
+    "The cautions: AWS says Ergo ranked first among the open-weights models it tested and runs 3.5 times as fast as Claude Opus 5.5 at one tenth of the cost, and all of those figures come from the company's own tests. VentureBeat notes that Artificial Analysis had not yet added the model to its index on launch day, and that the model card admits it is text only, cannot read images, and trails the strongest closed models on first-attempt accuracy. The licence is a custom one and not open source in the usual sense, VentureBeat reports: internal use and building the model into your own product are allowed, but a company that sells model hosting as a service and earns more than $20 million a year needs a separate agreement with Amazon, and the usage policy requires human oversight for consequential decisions such as hiring and credit. Neither source said anything about how the model performs in Arabic or which Bedrock regions offer it."
+   ],
+   "biz": "If your company runs coding agents or high-volume text tasks on AWS, the price is worth a trial: run Ergo and the model you use today on the same task and compare the full cost per task and the quality of the result, not just the price per million tokens. Running the weights yourself is not realistic for most small and mid-size companies, since the smallest version is 626 GB and needs serious hardware. Before relying on it, test it on Arabic text from your own work, and check which Bedrock region serves it if where your data is processed matters to you."
+  },
+  "sources": [
+   [
+    "AWS News Blog: AWS builds for more ambitious agents",
+    "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+   ],
+   [
+    "VentureBeat: Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+    "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+   ]
+  ]
  }
 ]
