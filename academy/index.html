@@ -323,11 +323,11 @@ const HUDERA_CONFIG = {"supabaseUrl": "https://aetdmyxpbxlkywkvltae.supabase.co"
       <div class="card" style="margin-top:14px"><b style="color:var(--ink)">التقييم</b> · ${noLive(m.grading).map(g => `${esc(g[0])} <b>${g[1]}٪</b>`).join(" · ")}</div>
     </div></section>
     <section id="pk"><div class="wrap">
-      <h2 class="sec">الباقات</h2><p class="lead">السعر 50$ للجلسة الواحدة. من مصر يمكنك الدفع بالجنيه بسعر اليوم عبر إنستاباي أو فودافون كاش، ومن الدول الأخرى نتواصل معك بوسيلة الدفع المناسبة.</p>
+      <h2 class="sec">الباقات</h2><p class="lead">سعر الدورة كاملة <bdi dir="ltr">$15</bdi> (8 جلسات). من مصر يمكنك الدفع بالجنيه بسعر اليوم عبر إنستاباي أو فودافون كاش، ومن الدول الأخرى نتواصل معك بوسيلة الدفع المناسبة.</p>
       <div class="g3">${pkgs().map(p => `<div class="card pkg ${p.default ? "pop" : ""}">${p.default ? `<span class="flag">الأكثر اختياراً</span>` : ""}
         <h3>${esc(p.ar)}</h3><p class="pnote">${LIVE_RX.test(p.note || "") ? "" : esc(p.note || "")}</p>
-        <div class="price"><b>$${Math.round(Number(p.usd) / nSess())}</b><span>للجلسة الواحدة</span></div>
-        <span class="persess">الدورة كاملة $${Number(p.usd)} (${nSess()} جلسات)${rate() ? ` · ${egp(p.usd)}` : ""}</span>
+        <div class="price"><b>$${Number(p.usd)}</b><span>الدورة كاملة</span></div>
+        <span class="persess">${nSess()} جلسات${rate() ? ` · ${egp(p.usd)}` : ""}</span>
         <ul>${noLive(p.features).map(f => `<li>${esc(f)}</li>`).join("")}</ul>
         <a class="btn ${p.default ? "primary" : ""}" href="#/enroll/${esc(p.key)}">اختر هذه الباقة</a></div>`).join("")}</div>
       <div class="card" style="margin-top:14px;border-color:var(--ok)"><b style="color:var(--ink)">🛡️ ضمان الاستفادة أو استرداد المبلغ</b><p style="margin:6px 0 0;font-size:15px">إذا أتممت الدورة ولم تستفد، نردّ لك المبلغ كاملاً، بشرط أن تكون أتممت كل دروس الجلسات (الفيديوهات)، وسلّمت كل المهام، وحللت كل الاختبارات، وطلبت الاسترداد خلال 14 يوماً من آخر جلسة. وإذا انسحبت قبل الجلسة الأولى يُردّ لك المبلغ كاملاً.</p></div>
