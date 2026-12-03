@@ -891,5 +891,53 @@
     "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
    ]
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "claude-on-premises-aws-ai-factories",
+  "tag": {
+   "ar": "أدوات الأعمال",
+   "en": "Business tools"
+  },
+  "ar": {
+   "title": "Claude يعمل لأول مرة داخل مراكز بيانات العملاء عبر AWS AI Factories، والعرض موجّه للجهات الكبيرة والمنظَّمة",
+   "desc": "Anthropic و AWS تتيحان تشغيل Claude داخل مركز بيانات العميل عبر AWS AI Factories، في مناطق جغرافية معتمدة لم تُعلن قائمتها.",
+   "body": [
+    "نشرت Anthropic يوم 2 ديسمبر 2026، بالتزامن مع مؤتمر AWS re:Invent، أن Claude صار متاحاً عبر AWS AI Factories: تبني AWS وتشغّل بيئة مخصصة داخل مركز بيانات العميل، ويوفّر العميل المساحة والكهرباء والتبريد، ويجري الاستدلال كله على هذه البنية فتبقى المدخلات والمخرجات داخل الموقع. الوصول يتم من خلال Amazon Bedrock بالواجهات نفسها، وتشمل النماذج عائلات Claude Opus و Sonnet و Haiku، أما نماذج Fable فيختلف توفرها بحسب المنطقة. تقول Anthropic إن العميل و AWS يتفقان معاً على جنسية المشغّلين وتصاريحهم الأمنية. بحسب TechCrunch و The Register، يعتمد العزل على عتاد Nitro v7 الذي تقول AWS إنه يمنع AWS ومزوّد النموذج من الوصول إلى الطلبات والمخرجات والملفات. أُعلنت في اليوم نفسه خدمة Claude Managed Agents for Amazon Bedrock في معاينة عامة، لبناء وكلاء يعملون داخل حساب العميل على AWS، من دون رسوم إضافية فوق أسعار Bedrock المعتادة.",
+    "نقاط الحذر: العرض متاح في \"مناطق جغرافية معتمدة\" لم تنشر Anthropic قائمتها، ويبدأ الطلب بالتواصل مع فريق الحسابات، ولم يُعلن أي سعر. لم يذكر أي من المصادر التي راجعناها السعودية أو الإمارات أو مصر أو الأردن، والجهتان اللتان وردت شهادتاهما في إعلان Anthropic هما Akbank في تركيا و Forlex في البرازيل. هذا ليس خادماً تشتريه وتضعه في مكتبك: يذكر موقع Techzine، نقلاً عن The New Stack، أن العميل يحتاج قدرة كهربائية بين 5 و 10 ميغاواط تقريباً، أي منشأة بحجم مركز بيانات، وأن AWS هي من تدير التشغيل. Claude يبقى نموذجاً مغلقاً لا تحصل على أوزانه، ووعود العزل صادرة عن الشركتين ولم يتحقق منها طرف مستقل في المصادر. تختلف التقارير في يوم الإعلان بين 1 و 2 ديسمبر، وإعلان Anthropic مؤرخ في 2 ديسمبر."
+   ],
+   "biz": "هذا العرض ليس للشركات الصغيرة والمتوسطة مباشرة، فهو يحتاج مركز بيانات كاملاً والتزاماً بحجم لا تتحمله إلا البنوك والجهات الحكومية والشركات الكبرى. أهميته لك غير مباشرة: إن كنت تبيع لجهة منظَّمة تشترط بقاء بياناتها داخل البلد، فقد تصبح هذه الجهة قادرة على استخدام Claude محلياً، بشرط أن تكون دولتها ضمن المناطق المعتمدة، وهذا لم يتأكد بعد لمنطقتنا. إلى أن يتضح ذلك، ابقَ على ما هو متاح فعلاً: اسأل مزوّدك كتابةً أين تُعالج بياناتك ومن يستطيع الوصول إليها، ولا تبنِ خطة على توفر لم يُعلن."
+  },
+  "en": {
+   "title": "Claude runs inside customers' own data centers for the first time through AWS AI Factories, aimed at large regulated organizations",
+   "desc": "Anthropic and AWS now offer Claude inside a customer's own data center via AWS AI Factories, in approved geographies that have not been listed.",
+   "body": [
+    "On 2 December 2026, alongside the AWS re:Invent conference, Anthropic published that Claude is now available through AWS AI Factories: AWS builds and operates a dedicated deployment inside the customer's own data center, the customer supplies the space, power and cooling, and all inference runs on that infrastructure so inputs and outputs stay on site. Access is through Amazon Bedrock with the same APIs, and the models covered are the Claude Opus, Sonnet and Haiku families, while access to Fable models varies by geography. Anthropic says the customer and AWS jointly agree on the nationality and security clearance of the operators. According to TechCrunch and The Register, isolation relies on Nitro v7 hardware, which AWS says keeps both AWS and the model provider from reaching prompts, outputs and uploaded files. Announced the same day, Claude Managed Agents for Amazon Bedrock entered public preview for building agents that run inside the customer's AWS account, at no extra charge beyond normal Bedrock pricing.",
+    "The cautions: the offer is available in \"approved geographies\" that Anthropic has not listed, access starts with a call to the account team, and no price has been published. None of the sources we read mentions Saudi Arabia, the UAE, Egypt or Jordan, and the two organizations giving testimonials in Anthropic's announcement are Akbank in Türkiye and Forlex in Brazil. This is not a server you buy and put in your office: Techzine, citing The New Stack, says a customer needs roughly 5 to 10 megawatts of power capacity, which means a data-center-scale facility, and AWS runs the operations. Claude remains a closed model whose weights you do not receive, and the isolation promises come from the two companies, with no independent verification in the sources. Reports differ on whether the announcement was made on 1 or 2 December, and Anthropic's own post is dated 2 December."
+   ],
+   "biz": "This offer is not aimed at small and mid-size companies directly, since it needs a full data center and a commitment that only banks, government bodies and large enterprises can carry. It matters to you indirectly: if you sell to a regulated organization that requires its data to stay in the country, that organization may become able to use Claude locally, provided its country is among the approved geographies, which is not yet confirmed for our region. Until that is clear, stay with what is actually available: ask your provider in writing where your data is processed and who can access it, and do not build a plan on availability that has not been announced."
+  },
+  "sources": [
+   [
+    "Anthropic: Run Claude on premises via AWS AI Factories",
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+   ],
+   [
+    "Anthropic: Claude Managed Agents for Amazon Bedrock",
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+   ],
+   [
+    "TechCrunch: AWS is making Anthropic Claude available on-premises for the first time",
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+   ],
+   [
+    "The Register: AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    "Techzine: AWS takes Claude on-premises for the first time",
+    "https://www.techzine.eu/news/infrastructure/146246/aws-takes-claude-on-premises-for-the-first-time/"
+   ]
+  ]
  }
 ]
