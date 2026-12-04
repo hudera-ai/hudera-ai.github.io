@@ -939,5 +939,45 @@
     "https://www.techzine.eu/news/infrastructure/146246/aws-takes-claude-on-premises-for-the-first-time/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "openai-dots-chatgpt-plus-business-worldwide",
+  "tag": {
+   "ar": "أدوات الأعمال",
+   "en": "Business tools"
+  },
+  "ar": {
+   "title": "OpenAI تفتح وكيلها الاستباقي dots لمشتركي ChatGPT Plus و Business حول العالم، والاستخدام الموسّع مؤقت",
+   "desc": "OpenAI تتيح وكيلها الاستباقي dots لمشتركي ChatGPT Plus و Business عالمياً، والاستخدام الموسّع مؤقت، وفوترة Enterprise تبدأ 14 يناير 2027.",
+   "body": [
+    "أعلنت OpenAI يوم 2 ديسمبر 2026 أن dots صار متاحاً عالمياً في خطط ChatGPT Plus و Pro و Business Standard و Business Premium، ومفعّلاً افتراضياً في ChatGPT Enterprise. تصف الشركة dots بأنه مساعد شخصي استباقي يعمل على حاسوب سحابي خاص به ويستخدم التطبيقات المربوطة بحسابك، فيتابع مهام مستمرة بين المحادثات، مثل ملاحقة متابعات المبيعات أو رصد ارتفاع فاتورة أو مراقبة إعلانات الشقق. يرتبط بالبريد والتقويم من Google و Microsoft و iCloud وبـ Google Drive، وبأدوات عمل مثل HubSpot و Atlassian و SharePoint و Slack. بحسب 9to5Mac و Digital Trends، كانت الميزة تتطلب في الغالب خطة Pro التي تبدأ من 100 دولار شهرياً، وصارت الآن ضمن Plus بسعر 20 دولاراً شهرياً. يرافق الإعلان تحديث لتطبيق الجوال لمشتركي Plus و Pro و Business يتيح تثبيت الميزات المفضلة في شريط التبويبات، وتقول OpenAI إن عنواناً بريدياً خاصاً بكل dot سيأتي قريباً من دون تاريخ محدد.",
+    "نقاط الحذر: حدود الاستخدام الموسّعة في Plus و Pro و Business مؤقتة، ولم تنشر OpenAI أرقاماً ولا تاريخ انتهاء. المهام التي يبدؤها dot في ChatGPT Work و Codex تُحتسب من رصيدك المعتاد. في Enterprise التجربة مجانية حتى 13 يناير 2027 وتبدأ الفوترة في 14 يناير، ولم يرد سعر في المصادر التي راجعناها. تذكر 9to5Mac و Digital Trends أن الوصول في Plus يصل تدريجياً وقد لا يظهر في حسابك فوراً، وتضيف Digital Trends شرط أن يكون المستخدم بعمر 18 عاماً أو أكثر في منطقة مدعومة من دون قائمة بهذه المناطق. لم يذكر أي مصدر السعودية أو الإمارات أو مصر أو الأردن أو اللغة العربية بالاسم. الشراء عبر ChatGPT Wallet مقصور على مشتركي Plus و Pro في الولايات المتحدة، وكثير من الخدمات المذكورة في الأمثلة مثل Instacart و DoorDash أمريكية. تقول OpenAI إن dots يطلب موافقتك قبل الإجراءات المهمة، مثل إرسال بريد أو إتمام شراء، وهذا وصف الشركة نفسها."
+   ],
+   "biz": "إن كان فريقك مشتركاً في ChatGPT Plus أو Business فقد يظهر dots في حساباتكم من دون تكلفة إضافية الآن، وهو يستحق تجربة محدودة على مهمة واحدة مثل متابعة عروض الأسعار المعلّقة. قبل ربطه ببريد الشركة وملفاتها، حدّد من يحق له ذلك وما الذي يجوز للوكيل فعله، وراجع ما ينجزه في صفحة النشاط. لا تبنِ سير عمل دائماً على الحدود الحالية لأنها مؤقتة، وإن كنتم على Enterprise فقرّروا قبل 14 يناير 2027 هل تبقونه مفعّلاً."
+  },
+  "en": {
+   "title": "OpenAI opens its proactive dots agent to ChatGPT Plus and Business subscribers worldwide, with temporary extra usage",
+   "desc": "OpenAI opens its proactive dots agent to ChatGPT Plus and Business worldwide; extra usage is temporary and Enterprise billing starts 14 January 2027.",
+   "body": [
+    "On 2 December 2026 OpenAI announced that dots is now available globally on the ChatGPT Plus, Pro, Business Standard and Business Premium plans, and switched on by default in ChatGPT Enterprise. The company describes dots as a proactive personal assistant that runs on its own cloud computer and uses the apps connected to your account, so it keeps working on ongoing responsibilities between chats, such as tracking sales follow-ups, spotting a bill increase or watching apartment listings. It connects to Google, Microsoft and iCloud email and calendar, to Google Drive, and to work tools such as HubSpot, Atlassian, SharePoint and Slack. According to 9to5Mac and Digital Trends, the feature mostly required the Pro plan, which starts at $100 a month, and is now included in Plus at $20 a month. The announcement comes with a mobile app update for Plus, Pro and Business users that lets you pin favourite features to the tab bar, and OpenAI says a dedicated email address for each dot is coming soon, with no date given.",
+    "The cautions: the extended usage limits on Plus, Pro and Business are temporary, and OpenAI has published neither numbers nor an end date. Tasks a dot starts in ChatGPT Work and Codex count against your normal allowance. On Enterprise the trial is free through 13 January 2027 and billing begins on 14 January, with no price stated in the sources we read. 9to5Mac and Digital Trends report that Plus access is arriving gradually and may not appear on your account straight away, and Digital Trends adds that users must be 18 or older in a supported region, without a list of those regions. No source names Saudi Arabia, the UAE, Egypt, Jordan or the Arabic language. Purchases through ChatGPT Wallet are limited to Plus and Pro users in the United States, and many of the services in the examples, such as Instacart and DoorDash, are American. OpenAI says dots asks for your approval before important actions, such as sending an email or completing a purchase, and that is the company's own description."
+   ],
+   "biz": "If your team is on ChatGPT Plus or Business, dots may appear in your accounts at no extra cost now, and it is worth a limited trial on one task such as following up on pending quotations. Before connecting it to company email and files, decide who is allowed to do that and what the agent may do, and review its work in the activity view. Do not build a permanent workflow on today's limits because they are temporary, and if you are on Enterprise, decide before 14 January 2027 whether to keep it switched on."
+  },
+  "sources": [
+   [
+    "OpenAI: Bringing dots to more people in ChatGPT",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   ],
+   [
+    "9to5Mac: OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
+    "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+   ],
+   [
+    "Digital Trends: ChatGPT Plus just got the AI agent that used to need a $100 Pro plan",
+    "https://www.digitaltrends.com/computing/chatgpt-plus-just-got-the-ai-agent-that-used-to-need-a-100-pro-plan/"
+   ]
+  ]
  }
 ]
