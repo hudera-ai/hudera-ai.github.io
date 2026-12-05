@@ -979,5 +979,57 @@
     "https://www.digitaltrends.com/computing/chatgpt-plus-just-got-the-ai-agent-that-used-to-need-a-100-pro-plan/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "chrome-p256-ca-deadline-post-quantum-push",
+  "tag": {
+   "ar": "أمن",
+   "en": "Security"
+  },
+  "ar": {
+   "title": "Chrome يحدد 15 مارس 2027 موعداً لوقف الثقة بشهادات HTTPS المرتبطة بمفاتيح P-256، بعد تحذير أمريكي من اكتشافات الذكاء الاصطناعي في التشفير",
+   "desc": "Google تعتزم أن يوقف Chrome الثقة بمفاتيح جهات الإصدار من نوع ECDSA P-256 في 15 مارس 2027، والمواقع المتأثرة ستعرض تحذيراً بملء الصفحة.",
+   "body": [
+    "في 2 ديسمبر 2026 أصدرت ثلاث جهات أمريكية (مكتب المدير الوطني للأمن السيبراني ONCD ووكالة NSA ووكالة CISA) بياناً مشتركاً يقول إن شركات ذكاء اصطناعي أمريكية أبلغت عن اكتشافات تمس أمان بعض أنواع التشفير المستخدمة حالياً. البيان لا يسمّي الشركات ولا الخوارزميات، ويقول إن التقييم الحالي هو أن هذه التطورات لا تشكل تهديداً فورياً وواسعاً، لكنه يدعو إلى تحديث البنية الرقمية بسرعة. في اليوم نفسه نشرت Amazon و Anthropic و Apple و Cloudflare و Google و Microsoft و OpenAI و Oracle بياناً قصيراً يؤيد التوجيه الحكومي ويحث المؤسسات على الانتقال في أقرب وقت إلى خوارزميات التشفير ما بعد الكمي التي اعتمدها NIST، من دون أي تفاصيل تقنية ولا موعد.",
+    "الخطوة العملية جاءت من Google في 3 ديسمبر: فريق أمان Chrome قال إنه يعتزم، اعتباراً من 15 مارس 2027، وقف الثقة بمفاتيح جهات إصدار الشهادات (CA) من نوع ECDSA P-256. بعد هذا التاريخ سيعرض Chrome تحذيراً بملء الصفحة لزوار أي موقع تمر سلسلة شهادته بجهة إصدار تستخدم هذا المفتاح. المقصود مفتاح جهة الإصدار في السلسلة، لا مفتاح موقعك نفسه، فقد يتأثر موقع مفتاحه RSA إن كانت الشهادة الوسيطة من نوع P-256. تقول Google إنها تواصلت مع كل جهات الإصدار المتأثرة لكنها لم تنشر أسماءها، ولم تذكر إصدارات Chrome أو المنصات المشمولة ولا أي استثناءات، ولم تربط القرار بهجوم محدد. خبراء تحدثوا إلى Cybersecurity Dive قالوا إنه لا دليل على أن الذكاء الاصطناعي كسر التشفير الحديث، ووصف أحدهم الأمر بأنه دعوة استراتيجية لا حالة طوارئ."
+   ],
+   "biz": "إن كان لشركتك موقع أو متجر إلكتروني أو بوابة عملاء، اطلب هذا الشهر من مزود الاستضافة أو من يدير الموقع أن يفحص سلسلة شهادة HTTPS لكل نطاق ونطاق فرعي، وأن يؤكد لك كتابياً هل فيها جهة إصدار بمفتاح ECDSA P-256. إن وُجدت، فالمطلوب شهادة بديلة من سلسلة أخرى قبل 15 مارس 2027، وهذا في العادة إجراء بسيط ومنخفض التكلفة عند المزود، لكن إهماله يعني صفحة تحذير تُبعد العملاء عن موقعك. لا داعي للذعر ولا لشراء حلول «مقاومة للكم» على عجل: الجهات الأمريكية نفسها تقول إن التهديد ليس فورياً."
+  },
+  "en": {
+   "title": "Chrome sets 15 March 2027 to stop trusting HTTPS certificates tied to P-256 CA keys, after a US warning about AI discoveries in cryptography",
+   "desc": "Google intends Chrome to stop trusting ECDSA P-256 certificate authority keys on 15 March 2027; affected websites will show a full-page warning.",
+   "body": [
+    "On 2 December 2026 three US bodies (the Office of the National Cyber Director, the NSA and CISA) issued a joint statement saying American AI companies have disclosed discoveries that affect the security of some cryptography in use today. The statement names neither the companies nor the algorithms, and says the current assessment is that these advances are not an immediate and widespread threat, while calling for digital infrastructure to be upgraded quickly. The same day Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle published a short statement backing the government guidance and urging organizations to move as soon as possible to the post-quantum algorithms standardized by NIST, with no technical detail and no deadline.",
+    "The practical step came from Google on 3 December: the Chrome Security Team said it intends, as of 15 March 2027, to stop trusting certificate authority (CA) keys that use ECDSA P-256. After that date Chrome will show a full-page warning to visitors of any site whose certificate chains to a CA using such a key. The rule is about the CA key in the chain, not your own site key, so a site with an RSA key can still be affected if its intermediate certificate is P-256. Google says it has contacted every affected CA but has not published their names, and it does not state which Chrome versions or platforms are covered or whether there are exemptions, nor does it tie the decision to a specific attack. Experts quoted by Cybersecurity Dive said there is no evidence that AI has broken modern encryption, and one called this a strategic call rather than an emergency."
+   ],
+   "biz": "If your company runs a website, online store or customer portal, ask your hosting provider or whoever manages the site this month to check the HTTPS certificate chain for every domain and subdomain, and to confirm in writing whether it includes a CA with an ECDSA P-256 key. If it does, you need a replacement certificate from a different chain before 15 March 2027; for most providers that is a routine, low-cost change, but ignoring it means a warning page that turns customers away. There is no reason to panic or to rush into buying \"quantum-proof\" products: the US agencies themselves say the threat is not immediate."
+  },
+  "sources": [
+   [
+    "Google (Chrome Security Team): Keeping HTTPS Connections Safe in Chrome",
+    "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+   ],
+   [
+    "NSA: Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+   ],
+   [
+    "OpenAI: Joint statement on transition to post-quantum cryptography",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+   ],
+   [
+    "Cybersecurity Dive: Cybersecurity experts urge calm as government encryption warnings spark confusion",
+    "https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/"
+   ],
+   [
+    "Al Jazeera: Tech giants urge shift to post-quantum encryption after US gov't warning",
+    "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+   ],
+   [
+    "Cyber Security News: Google Chrome to Issue Security Warnings for Websites Using Certain HTTPS Certificates Starting 2027",
+    "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/"
+   ]
+  ]
  }
 ]
