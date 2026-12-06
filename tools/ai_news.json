@@ -1031,5 +1031,53 @@
     "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "alibaba-qwen4-35b-a3b-open-weights-single-gpu",
+  "tag": {
+   "ar": "نماذج",
+   "en": "Models"
+  },
+  "ar": {
+   "title": "Alibaba تفتح أوزان Qwen4-35B-A3B: أول نموذج مفتوح من جيل Qwen4، برخصة Apache 2.0 ويعمل بعد الضغط على بطاقة رسوميات واحدة",
+   "desc": "Alibaba نشرت في 4 ديسمبر 2026 أوزان Qwen4-35B-A3B برخصة Apache 2.0: نموذج يفهم النص والصور والفيديو بنافذة سياق مليون رمز.",
+   "body": [
+    "في 4 ديسمبر 2026 نشر فريق Qwen في Alibaba أوزان النموذج Qwen4-35B-A3B على Hugging Face و ModelScope برخصة Apache 2.0، وهي رخصة تسمح بالاستخدام التجاري. هذا أول نموذج مفتوح الأوزان من جيل Qwen4، أما Qwen4-Max الأكبر الذي صدر في نوفمبر فما زال متاحاً عبر الواجهة البرمجية السحابية فقط. بحسب بطاقة النموذج الرسمية، حجمه الأساسي 35 مليار معامل لكنه يشغّل نحو 3 مليارات منها فقط لكل رمز، وهذا سبب سرعته وانخفاض تكلفة تشغيله. يقبل النص والصور والفيديو ويخرج نصاً، ونافذة سياقه نحو مليون رمز، وفيه مستويات تفكير يمكن رفعها أو إيقافها. تقول البطاقة إن نماذج مفتوحة أخرى من Qwen4 في الطريق، من دون أسماء أو مواعيد.",
+    "النسخة الكاملة تحتاج خوادم ببطاقات مراكز البيانات، لكن النسخ المضغوطة التي نشرها المجتمع تحتاج نحو 18 إلى 25 غيغابايت من الذاكرة بحسب VentureBeat ومصادر أخرى، أي بطاقة رسوميات واحدة بذاكرة 24 غيغابايت أو حاسوب Mac بذاكرة موحدة مماثلة. هذه الأرقام من أدلة واختبارات أطراف ثالثة لا من Alibaba نفسها. في القياس المستقل نقل VentureBeat أن النموذج سجل 25 نقطة في مؤشر Artificial Analysis، مقابل 20 للنموذج المفتوح السابق Qwen3.8-27B و 28 للنموذج الأكبر Qwen3.8-Flash-Next، وأن المؤشر نفسه وجده كثير الكلام وضعيفاً في استرجاع المعلومات من الذاكرة. مقارنات Alibaba الخاصة تظهره متقدماً في بعض اختبارات البرمجة ومتأخراً في أخرى. ولمن لا يريد تشغيله بنفسه، تذكر التقارير أن سعره على Qwen Cloud نحو 0.06 دولار لكل مليون رمز إدخال و 0.36 دولار لكل مليون رمز إخراج."
+   ],
+   "biz": "إن كانت شركتك تتعامل مع عقود أو بيانات عملاء لا يصح أن تغادر مكاتبها، فهذا خيار جديد يستحق التجربة: نموذج يقرأ المستندات والصور ويعمل على جهاز واحد تملكه، برخصة لا تقيّد الاستخدام التجاري. لكن لا تبنِ عليه قبل اختباره على مهامك الفعلية، وخصوصاً باللغة العربية، فالمصادر التي راجعناها لا تذكر شيئاً عن جودته بالعربية، والقياسات المستقلة تشير إلى ضعف في دقة المعلومات. واحسب تكلفة من سيشغّل الجهاز ويصونه ويؤمّنه، فالنموذج المجاني لا يعني تشغيلاً مجانياً."
+  },
+  "en": {
+   "title": "Alibaba opens the weights of Qwen4-35B-A3B: the first open Qwen4 model, under Apache 2.0, and it runs on a single GPU once compressed",
+   "desc": "On 4 December 2026 Alibaba published Qwen4-35B-A3B under Apache 2.0: a model that reads text, images and video with a one-million-token context.",
+   "body": [
+    "On 4 December 2026 Alibaba's Qwen team published the weights of Qwen4-35B-A3B on Hugging Face and ModelScope under the Apache 2.0 license, which allows commercial use. It is the first open-weights model of the Qwen4 generation; the larger Qwen4-Max, released in November, is still available only through the cloud API. According to the official model card, the core model has 35 billion parameters but activates only about 3 billion of them per token, which is why it is fast and cheap to run. It accepts text, images and video and returns text, has a context window of about one million tokens, and offers reasoning levels that can be raised or switched off. The card says more open Qwen4 models are on the way, without names or dates.",
+    "The full version needs servers with data center GPUs, but the compressed builds published by the community need roughly 18 to 25 GB of memory according to VentureBeat and other outlets, which means a single 24 GB graphics card or a Mac with similar unified memory. Those figures come from third-party guides and tests, not from Alibaba itself. On independent measurement, VentureBeat reports that the model scored 25 on the Artificial Analysis index, against 20 for the previous open model Qwen3.8-27B and 28 for the larger Qwen3.8-Flash-Next, and that the same index found it wordy and weak at recalling facts. Alibaba's own comparisons show it ahead on some coding tests and behind on others. For those who do not want to host it, reports put its price on Qwen Cloud at about $0.06 per million input tokens and $0.36 per million output tokens."
+   ],
+   "biz": "If your company handles contracts or customer data that should not leave the office, this is a new option worth a trial: a model that reads documents and images and runs on one machine you own, under a license that does not restrict commercial use. Do not build on it before testing it on your real tasks, especially in Arabic: the sources we reviewed say nothing about its Arabic quality, and independent tests point to weak factual accuracy. Also count the cost of whoever will run, maintain and secure the machine, because a free model does not mean free operation."
+  },
+  "sources": [
+   [
+    "Hugging Face: Qwen/Qwen4-35B-A3B (official model card)",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   [
+    "Hugging Face blog: Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "https://huggingface.co/blog/qwen4"
+   ],
+   [
+    "VentureBeat: Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+    "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+   ],
+   [
+    "TechResearchOnline: Qwen 4 Is Here: Alibaba Releases Open Qwen4-35B-A3B Model",
+    "https://techresearchonline.com/news/qwen4-open-weight-model/"
+   ],
+   [
+    "World Today Journal: Alibaba Releases Qwen4-35B-A3B, a Multimodal Model for 24 GB GPUs",
+    "https://world-today-journal.com/alibaba-releases-qwen4-35b-a3b-a-multimodal-model-for-24-gb-gpus/"
+   ]
+  ]
  }
 ]
