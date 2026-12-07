@@ -1079,5 +1079,57 @@
     "https://world-today-journal.com/alibaba-releases-qwen4-35b-a3b-a-multimodal-model-for-24-gb-gpus/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "anthropic-openai-cryptography-weaknesses-2027-migration",
+  "tag": {
+   "ar": "أمن",
+   "en": "Security"
+  },
+  "ar": {
+   "title": "Anthropic و OpenAI تؤكدان أن نماذج غير منشورة كشفت نقاط ضعف في بعض تشفير الإنترنت، وتقدّمان ترحيل أنظمتهما إلى النصف الأول من 2027",
+   "desc": "Anthropic و OpenAI قالتا في 5 ديسمبر 2026 إن نماذج غير منشورة كشفت نقاط ضعف في بعض تشفير الإنترنت، وإن التهديد ليس فورياً.",
+   "body": [
+    "في 5 ديسمبر 2026 نشرت Anthropic و OpenAI البيان المشترك نفسه على موقعيهما. يقول البيان إن باحثين في كل شركة، كلٌّ على حدة، اكتشفوا خلال الأشهر الأخيرة وأثناء اختبار نماذج لم تُطرح بعد نقاط ضعف في بعض التشفير الذي يحمي الإنترنت. ويصف هذه النقاط بأنها في الرياضيات التي يقوم عليها التشفير وأنها كانت موجودة دائماً. البيان لا يسمّي أي خوارزمية ولا حجم مفتاح ولا بروتوكول. ويقول إن الاكتشافات ليست تهديداً فورياً للجمهور، ولا تمس معايير التشفير ما بعد الكمي التي اعتمدها NIST لأنها مبنية على رياضيات مختلفة، ولا علاقة لها بالأوراق البحثية التي نشرتها Anthropic مؤخراً عن التشفير الشبكي. وتقول الشركتان إنهما أبلغتا الحكومة الأمريكية فوراً، وإن هذه هي الاكتشافات التي أشارت إليها الحكومة في إعلانها يوم 2 ديسمبر.",
+    "الالتزام العملي في البيان هو موعد: الشركتان تقدّمان ترحيل أنظمتهما إلى التشفير ما بعد الكمي من خطة كانت تمتد لسنوات إلى النصف الأول من 2027، على أن تنتهي الأنظمة الحساسة قبل ذلك. وتنصحان المؤسسات الأخرى باتباع الخطوات التي نشرتها NSA في 2 ديسمبر. الاطلاع على الاكتشافات مقيّد، والأساليب وتواريخ الاكتشاف الدقيقة لن تُنشر، وتقول الشركتان إنهما تضيفان ضوابط حتى لا تساعد نماذجهما التجارية والداخلية في بناء هجمات جديدة على التشفير الشائع. وتعارضان إبطاء هذا النوع من البحث، لأن المختبرات الأمريكية ليست الوحيدة التي تعمل فيه. يبقى الأهم مجهولاً: أي الأنظمة متأثرة وما تكلفة الهجوم. موقعا Decrypt و PostQuantum ينقلان عن Financial Times أن الاكتشافات لم تكسر RSA-2048، والشركتان لم تؤكدا ذلك، وكاتب PostQuantum انتقد غياب أي مراجعة مستقلة معلنة."
+   ],
+   "biz": "لا شيء يتغير في شركتك اليوم: لم يُسحب أي منتج، والشركتان تقولان إنه لا خطر فورياً على أحد. لكن حين يمنح مختبران من أكبر مختبرات الذكاء الاصطناعي نفسيهما مهلة حتى منتصف 2027، فهذه إشارة إلى أن الانتقال إلى التشفير ما بعد الكمي صار مسألة 2027 لا 2030، والشركة الصغيرة أو المتوسطة لا تنفذه بنفسها بل ينفذه مزودوها. اسأل كتابياً مزودي الاستضافة والخدمات السحابية وبوابة الدفع والشبكة الخاصة VPN وبرنامج المحاسبة عن جدولهم الزمني، وحافظ على تحديث المتصفحات والخوادم والأجهزة، واحذر ممن يبيعك على عجل منتجات «مقاومة للكم» استغلالاً لهذا الخبر."
+  },
+  "en": {
+   "title": "Anthropic and OpenAI confirm unreleased models found weaknesses in some internet cryptography, and pull their own migration forward to the first half of 2027",
+   "desc": "On 5 December 2026 Anthropic and OpenAI said unreleased models found weaknesses in some internet cryptography, and that the threat is not immediate.",
+   "body": [
+    "On 5 December 2026 Anthropic and OpenAI published the same joint statement on their websites. It says that in recent months researchers at each company, working separately and testing models that have not been released, found weaknesses in some of the cryptography that protects the internet. The weaknesses are described as lying in the underlying mathematics and as having always been there. The statement names no algorithm, key size or protocol. It says the findings are not an immediate threat to the public, do not affect the post-quantum standards approved by NIST because those rest on different mathematics, and are unrelated to the lattice cryptography papers Anthropic published recently. Both companies say they reported the findings promptly to the US government, and that these are the discoveries the government referred to in its 2 December announcement.",
+    "The concrete commitment in the statement is a date: both companies are pulling the migration of their own systems to post-quantum cryptography forward, from a plan that ran several years out to the first half of 2027, with critical systems finishing earlier. They advise other organizations to follow the steps the NSA set out on 2 December. Access to the findings is restricted, the methods and exact discovery dates will not be published, and both say they are adding safeguards so that their commercial and internal models do not help build new attacks on widely used cryptography. They also argue against slowing this kind of research, noting that American labs are not the only ones doing it. The important part is still unknown: which systems are affected and what an attack would cost. Decrypt and PostQuantum cite a Financial Times report that the findings did not break RSA-2048, which the companies have not confirmed, and the author of PostQuantum criticized the absence of any announced independent review."
+   ],
+   "biz": "Nothing changes in your company today: no product was withdrawn, and the companies say no one is at immediate risk. But when two of the largest AI labs give themselves until mid-2027, it signals that the move to post-quantum encryption is now a 2027 matter rather than a 2030 one, and a small or mid-size company does not carry it out itself; its suppliers do. Ask your hosting, cloud, payment gateway, VPN and accounting software providers in writing for their timetable, keep browsers, servers and devices updated, and be wary of anyone rushing to sell you \"quantum-proof\" products on the back of this news."
+  },
+  "sources": [
+   [
+    "Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   [
+    "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   ],
+   [
+    "CyberScoop: OpenAI, Anthropic say their nonpublic cryptography research presents no 'immediate threat to the public'",
+    "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+   ],
+   [
+    "PostQuantum: Anthropic and OpenAI Disclose Cryptographic Weaknesses",
+    "https://postquantum.com/post-quantum/anthropic-openai-cryptography-weaknesses/"
+   ],
+   [
+    "Decrypt: AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+   ],
+   [
+    "Data Studios: OpenAI and Anthropic report cryptography weaknesses, plan post-quantum switch by mid-2027",
+    "https://www.datastudios.org/post/openai-anthropic-cryptography-weaknesses-post-quantum-migration-2027"
+   ]
+  ]
  }
 ]
