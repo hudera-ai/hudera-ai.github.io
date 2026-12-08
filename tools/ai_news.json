@@ -1131,5 +1131,49 @@
     "https://www.datastudios.org/post/openai-anthropic-cryptography-weaknesses-post-quantum-migration-2027"
    ]
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "cohere-transcribe-2-nano-open-speech-arabic",
+  "tag": {
+   "ar": "نماذج",
+   "en": "Models"
+  },
+  "ar": {
+   "title": "Cohere تطلق Transcribe 2 و Transcribe 2 Nano: نموذجان مفتوحا الأوزان لتحويل الكلام إلى نص في 14 لغة منها العربية",
+   "desc": "Cohere أطلقت في 7 ديسمبر 2026 نموذجين مفتوحين لتفريغ الصوت إلى نص برخصة Apache 2.0، يدعمان 14 لغة منها العربية، مع نسخة صغيرة للأجهزة.",
+   "body": [
+    "في 7 ديسمبر 2026 أطلقت Cohere نموذجين لتحويل الكلام إلى نص: Transcribe 2 بنحو ملياري معامل، و Transcribe 2 Nano بنحو 450 مليون معامل، وهو أصغر ومخصص للتشغيل على الأجهزة. أوزان النموذجين منشورة على Hugging Face برخصة Apache 2.0 التي تسمح بالاستخدام التجاري. يدعمان 14 لغة: العربية والإنجليزية والفرنسية والألمانية والإيطالية والإسبانية والبرتغالية واليونانية والهولندية والبولندية والصينية واليابانية والكورية والفيتنامية. الجديد مقارنة بالإصدار السابق: توقيت لكل كلمة يخرج من النموذج نفسه، واكتشاف تلقائي للغة، وخيار بين نص حرفي يبقي التأتأة وكلمات الحشو ونص منظف يحذفها. وبحسب موقع ai.info يمكن تجربة النموذجين عبر واجهة Cohere البرمجية مجاناً بحدود استخدام، أما التسعير بالدقيقة عبر OpenRouter فلم يعلن بعد.",
+    "الأرقام كلها من قياسات Cohere نفسها. في الإنجليزية، متوسط نسبة الخطأ في الكلمات على سبع مجموعات اختبار عامة هو 4.39% للنموذج الكبير و 5.22% للنموذج الصغير. في العربية الصورة أدق: على اختبار FLEURS للفصحى المقروءة تذكر بطاقة النموذج 3.23% و 4.35%، لكن على لوحة Open Universal Arabic ASR التي تضم تسجيلات باللهجات ترتفع النسبة إلى 19.96% و 22.29%، أي خطأ في كلمة من كل خمس تقريباً. والبطاقة لا تحدد أي اللهجات مدعومة. هناك حدود واضحة أيضاً: لا تمييز بين المتحدثين، ولا تفريغ حي متواصل بل معالجة لتسجيلات جاهزة، ولا قوائم مفردات خاصة، والاكتشاف التلقائي للغة يضعف في المقاطع الأقصر من أربع ثوان ولا يعيد اسم اللغة التي اكتشفها."
+   ],
+   "biz": "إذا كانت شركتك تسجل مكالمات العملاء أو الاجتماعات أو الملاحظات الصوتية، فهذا خيار مجاني الترخيص يمكن تشغيله على خادمك أو حاسوبك، فلا يخرج الصوت إلى طرف ثالث. لكن لا تبن عليه قبل التجربة: الدقة جيدة في الفصحى الواضحة وأضعف كثيراً في اللهجات، والنموذج لا يفصل بين الموظف والعميل في المكالمة. اختبره على عشرين تسجيلاً حقيقياً من عملك بلهجة عملائك، واحسب تكلفة التشغيل والصيانة قبل مقارنته بخدمة مدفوعة جاهزة."
+  },
+  "en": {
+   "title": "Cohere releases Transcribe 2 and Transcribe 2 Nano: open-weights speech-to-text models for 14 languages, including Arabic",
+   "desc": "On 7 December 2026 Cohere released two open speech-to-text models under Apache 2.0, covering 14 languages including Arabic, with a small on-device version.",
+   "body": [
+    "On 7 December 2026 Cohere released two speech-to-text models: Transcribe 2, with about 2 billion parameters, and Transcribe 2 Nano, with about 450 million, a smaller model meant to run on devices. The weights of both are on Hugging Face under the Apache 2.0 license, which allows commercial use. They cover 14 languages: Arabic, English, French, German, Italian, Spanish, Portuguese, Greek, Dutch, Polish, Chinese, Japanese, Korean and Vietnamese. New compared with the previous release: a timestamp for every word produced by the model itself, automatic language detection, and a choice between a verbatim transcript that keeps hesitations and filler words and a cleaned one that removes them. According to ai.info, both can be tried through Cohere's API for free within rate limits, while per-minute pricing through OpenRouter has not been announced yet.",
+    "All the figures come from Cohere's own measurements. In English, the average word error rate across seven public test sets is 4.39% for the larger model and 5.22% for the smaller one. Arabic needs a closer look: on the FLEURS test of read standard Arabic the model card lists 3.23% and 4.35%, but on the Open Universal Arabic ASR Leaderboard, which includes dialect recordings, the rate rises to 19.96% and 22.29%, roughly one word in five. The card does not say which dialects are supported. There are clear limits too: no separation of speakers, no continuous live transcription, only processing of recorded audio, no custom vocabulary lists, and automatic language detection weakens on clips shorter than four seconds and does not report which language it detected."
+   ],
+   "biz": "If your company records customer calls, meetings or voice notes, this is a license-free option you can run on your own server or computer, so the audio does not go to a third party. But do not build on it before testing: accuracy is good on clear standard Arabic and much weaker on dialects, and the model does not tell the employee from the customer in a call. Try it on twenty real recordings from your business in your customers' dialect, and count the cost of running and maintaining it before comparing it with a ready-made paid service."
+  },
+  "sources": [
+   [
+    "Hugging Face: CohereLabs/cohere-transcribe-2.0-nano (model card)",
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+   ],
+   [
+    "ai.info: Cohere releases Transcribe 2 and a smaller Nano speech model",
+    "https://ai.info/news/cohere-transcribe-2-nano-speech-recognition"
+   ],
+   [
+    "NeoTeo: Cohere Transcribe 2 launch: what Nano adds and costs",
+    "https://www.neoteo.com/en/cohere-launches-transcribe-2-and-transcribe-2-nano-open-weight-speech-to-text-models"
+   ],
+   [
+    "AlphaSignal: Cohere Drops Transcribe 2, Beating Every Open Speech Model at 4.97% Error Rate",
+    "https://alphasignal.ai/news/cohere-drops-transcribe-2-beating-every-open-speech-model-at-4-97-error-rate"
+   ]
+  ]
  }
 ]
