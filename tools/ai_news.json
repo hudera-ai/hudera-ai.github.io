@@ -1175,5 +1175,45 @@
     "https://alphasignal.ai/news/cohere-drops-transcribe-2-beating-every-open-speech-model-at-4-97-error-rate"
    ]
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "uae-federal-decree-law-ai-government-entities",
+  "tag": {
+   "ar": "حكومات ومنطقة الخليج",
+   "en": "Government and Gulf"
+  },
+  "ar": {
+   "title": "الإمارات تصدر مرسوماً بقانون اتحادي ينظم استخدام الذكاء الاصطناعي في الجهات الاتحادية: رقابة بشرية وإفصاح، والقطاع الخاص خارج النطاق",
+   "desc": "الإمارات أعلنت في 8 ديسمبر 2026 مرسوماً بقانون ينظم استخدام الجهات الاتحادية للذكاء الاصطناعي: تقييم مخاطر ورقابة بشرية وإفصاح للمتعاملين.",
+   "body": [
+    "في 8 ديسمبر 2026 أعلنت حكومة الإمارات إصدار مرسوم بقانون اتحادي ينظم استخدام أنظمة الذكاء الاصطناعي في الجهات الاتحادية. يسري المرسوم على الجهات الاتحادية ولجانها، وعلى الجهات والأشخاص المكلفين بمهام تتصل بالعمل الحكومي. وبحسب The National و Crypto Briefing لا يسري على شركات القطاع الخاص ولا على المناطق الحرة، ولا يشمل الاستخدامات البسيطة مثل توليد المحتوى وتحليل المعلومات ما دام النظام لا يقرر ولا ينفذ بنفسه. يأتي المرسوم بعد أسابيع من بدء تدريب الموظفين الاتحاديين على وكلاء الذكاء الاصطناعي ضمن منصة FedAI.",
+    "أبرز ما نقلته التغطيات: على الجهة أن تقيّم مخاطر النظام قبل تشغيله وطوال استخدامه، وأن تتأكد من ملاءمته للمهمة. مخرجات الذكاء الاصطناعي تخضع لرقابة بشرية تتناسب مع درجة المخاطر ومدى استقلالية النظام. لا يجوز أن يحل النظام محل الجهة المختصة أو يمارس سلطتها التقديرية، وتبقى المسؤولية على الجهة نفسها. إذا كان للنظام دور مؤثر في قرار أو إجراء يمس شخصاً قانونياً وجب إبلاغه بذلك، وتبقى حقوق التظلم والاعتراض والطعن وطلب المراجعة قائمة. البيانات والمستندات تقدَّم للأنظمة لأغراض مصرح بها فقط مع حمايتها. مجلس الوزراء سيصدر القواعد العامة، وله إصدار قواعد خاصة لقطاعات أو أنشطة بعينها. التغطيات التي اطلعنا عليها لم تذكر رقم المرسوم ولا تاريخ نفاذه ولا العقوبات."
+   ],
+   "biz": "إذا كانت شركتك خاصة في الإمارات فهذا المرسوم لا يلزمك مباشرة بحسب التغطيات. لكن إن كنت تبيع حلول ذكاء اصطناعي لجهة اتحادية أو تنفذ مهام لحسابها، فتوقع أسئلة عن تقييم المخاطر ونقطة المراجعة البشرية وحماية البيانات وسجل ما فعله النظام، وجهّز إجاباتها من الآن. ولباقي دول المنطقة: هذه القواعد الأربع، تقييم المخاطر والرقابة البشرية والإفصاح وبقاء المسؤولية على الجهة، قائمة عملية جيدة لأي شركة تستخدم الذكاء الاصطناعي في قرارات تمس عملاءها."
+  },
+  "en": {
+   "title": "UAE issues a federal decree-law on AI use in federal entities: human oversight and disclosure required, private sector left out of scope",
+   "desc": "On 8 December 2026 the UAE announced a decree-law governing AI use by federal entities: risk assessment, human oversight and disclosure to affected people.",
+   "body": [
+    "On 8 December 2026 the UAE government announced a federal decree-law governing how federal entities use AI systems. It applies to federal entities and their committees, and to bodies and people entrusted with tasks tied to government work. According to The National and Crypto Briefing, it does not apply to private-sector companies or free zones, and it leaves out basic uses such as generating content and analysing information, as long as the system cannot decide or act on its own. The decree-law comes weeks after training of federal staff on AI agents began under the FedAI platform.",
+    "The main points in the coverage: an entity must assess the risks of a system before it goes live and throughout its use, and confirm it suits the task. AI outputs are subject to human oversight in proportion to the level of risk and how autonomous the system is. A system may not take the place of the competent entity or exercise its discretionary powers, and responsibility stays with the entity. When a system plays a material role in a decision or procedure that legally affects someone, that person must be told, and existing rights to lodge a grievance, object, appeal and ask for review remain. Data and documents may be given to AI systems only for authorised purposes and must be protected. The Cabinet will issue the general rules and may add specific rules for particular sectors or activities. The coverage we read did not give the decree-law's number, its effective date or any penalties."
+   ],
+   "biz": "If you run a private company in the UAE, this decree-law does not bind you directly, according to the coverage. But if you sell AI solutions to a federal entity or carry out tasks on its behalf, expect questions about risk assessment, the human review step, data protection and a record of what the system did, and prepare the answers now. For the rest of the region, the four rules here (assess risk, keep a human in charge, tell the people affected, keep responsibility with the organisation) make a sound practical checklist for any company using AI in decisions that affect its customers."
+  },
+  "sources": [
+   [
+    "The National: UAE issues new rules for AI use in federal government",
+    "https://www.thenationalnews.com/news/uae/2026/12/08/uae-issues-new-rules-for-ai-use-in-federal-government/"
+   ],
+   [
+    "Dubai Eye 103.8: UAE issues law regulating use of AI in federal entities",
+    "https://www.dubaieye1038.com/news/local/uae-issues-law-regulating-use-of-ai-in-federal-entities/"
+   ],
+   [
+    "Crypto Briefing: UAE enacts law setting rules for AI use across federal government",
+    "https://cryptobriefing.com/uae-law-regulating-ai-federal-government/"
+   ]
+  ]
  }
 ]
