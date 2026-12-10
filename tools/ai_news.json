@@ -1215,5 +1215,41 @@
     "https://cryptobriefing.com/uae-law-regulating-ai-federal-government/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "google-nano-banana-3-object-editing-brand-styles",
+  "tag": {
+   "ar": "أدوات",
+   "en": "Tools"
+  },
+  "ar": {
+   "title": "Google تطلق Nano Banana 3 في تطبيق Gemini: تعديل عنصر واحد داخل الصورة، خلفيات شفافة، وأنماط محفوظة بألوان وخطوط علامتك",
+   "desc": "Google أطلقت Nano Banana 3 في Gemini يوم 8 ديسمبر 2026: تعديل عناصر الصورة منفردة، خلفيات شفافة، وأنماط محفوظة بألوانك وخطوطك.",
+   "body": [
+    "في 8 ديسمبر 2026 أعلنت Google نموذج الصور Nano Banana 3 مع تجربة صور جديدة داخل تطبيق Gemini بدأ طرحها في اليوم نفسه. الفكرة الأساسية أن النموذج يتعرف على العناصر داخل الصورة، فيمكنك اختيار عنصر واحد وتعديله أو تغيير شكله أو حجمه أو حذفه من دون إعادة توليد الصورة كلها. يولّد النموذج أيضاً صوراً بخلفية شفافة مباشرة، وهذا يناسب الأيقونات والملصقات وعناصر التصميم. وتقول Google إن التحكم في النصوص داخل الصورة ودقة الألوان تحسّنا. وبحسب TechCrunch يستطيع النموذج تقسيم الصورة إلى طبقات، وتغيير لون عنصر أو خط نص من دون المساس بباقي الصورة، وتصدير ملفات SVG.",
+    "في التطبيق معرض قوالب وأنماط جاهزة، وإمكانية إنشاء حتى أربع صور دفعة واحدة للمقارنة، أو حتى عشر لمشتركي Google AI Pro و Ultra. ويمكنك بناء نمط خاص برفع صور مرجعية أو حفظ ألوان وخطوط، ثم استدعاؤه لاحقاً باسمه ومشاركته مع غيرك. تقول Google إن النموذج متاح لكل مستخدمي Gemini من عمر 18 سنة فأكثر مع حدود استخدام تختلف بحسب الاشتراك، ولم تذكر أرقام هذه الحدود ولا قائمة بالدول. كل صورة تُنشأ أو تُعدَّل في Gemini تحمل علامة SynthID غير المرئية وبيانات C2PA. وتذكر TechCrunch أن النموذج متاح أيضاً في بحث Google، وأن مشتركي Pro و Ultra يستخدمونه في Google Pics و Docs و Slides، وأنه سيصل لاحقاً إلى Gemini API وإلى أدوات خارجية مثل Adobe و Figma. لم نجد في ما اطلعنا عليه أسعاراً للمطورين."
+   ],
+   "biz": "إذا كان فريقك يجهز صور منشورات وعروض وإعلانات بسيطة، فتعديل عنصر واحد والخلفية الشفافة يختصران جولات التعديل مع المصمم في الأعمال الخفيفة، والنمط المحفوظ بألوانك وخطوطك يساعد على توحيد شكل الصور. جرّبه أولاً على صور فيها نص عربي واسم منتجك وراجع النتيجة بعين بشرية قبل النشر، فالمصادر لم تذكر شيئاً عن جودة النص العربي. وتذكّر أن الصور تحمل علامة تدل على أنها مصنوعة بالذكاء الاصطناعي، وأن حدود الاستخدام المجاني غير معلنة بالأرقام."
+  },
+  "en": {
+   "title": "Google launches Nano Banana 3 in the Gemini app: edit a single object in an image, transparent backgrounds, and saved styles with your brand colors and fonts",
+   "desc": "Google launched Nano Banana 3 in Gemini on 8 December 2026: single-object image edits, transparent backgrounds, and saved brand styles.",
+   "body": [
+    "On 8 December 2026 Google announced its Nano Banana 3 image model together with a redesigned image experience in the Gemini app, rolling out the same day. The core idea is that the model recognises the separate objects in an image, so you can pick one and tweak, restyle, resize or erase it without regenerating the whole picture. It can also produce images with a transparent background directly, which suits icons, stickers and design assets. Google says control over text inside images and color accuracy have improved. According to TechCrunch, the model can split an image into layers, change an object's color or a font without touching the rest of the image, and export SVG files.",
+    "The app adds a gallery of templates and ready styles, and lets you create up to four images at once to compare, or up to ten for Google AI Pro and Ultra subscribers. You can build your own style by uploading reference images or saving colors and fonts, then call it later by name and share it with others. Google says the model is open to all Gemini users aged 18 and over, with limits that vary by subscription; it gave no numbers for those limits and no country list. Every image created or edited in Gemini carries an invisible SynthID watermark and C2PA Content Credentials. TechCrunch adds that the model is also available in Google Search, that Pro and Ultra subscribers can use it in Google Pics, Docs and Slides, and that it will come later to the Gemini API and to third-party tools such as Adobe and Figma. We found no developer pricing in what we read."
+   ],
+   "biz": "If your team produces images for posts, slides and simple ads, single-object edits and transparent backgrounds can cut the back-and-forth with a designer on light work, and a saved style with your colors and fonts helps keep visuals consistent. Test it first on images that contain Arabic text and your product name, and have a person check the result before publishing, because the sources say nothing about Arabic text quality. Keep in mind that the images carry a marker showing they were made with AI, and that free usage limits are not published as numbers."
+  },
+  "sources": [
+   [
+    "Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+   ],
+   [
+    "TechCrunch: Google's Nano Banana 3 adds layers to take on pro image editing",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   ]
+  ]
  }
 ]
