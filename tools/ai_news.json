@@ -1291,5 +1291,93 @@
     "https://www.eweek.com/news/google-gemini-team-minis-workspace-preview/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "claude-duet-153-countries-no-waitlist",
+  "tag": {
+   "ar": "أدوات",
+   "en": "Tools"
+  },
+  "ar": {
+   "title": "Anthropic تفتح Claude Duet في 153 دولة من دون قائمة انتظار: وكيل استباقي يتابع البريد والتقويم ضمن الاشتراكات المدفوعة",
+   "desc": "في 10 ديسمبر 2026 خرج Claude Duet من المعاينة البحثية وصار متاحاً لخطط Pro و Max و Ultra و Team في 153 دولة من دون رسوم إضافية.",
+   "body": [
+    "في 10 ديسمبر 2026 أنهت Anthropic المعاينة البحثية لتطبيق Claude Duet وألغت قائمة الانتظار. Duet تطبيق مستقل يعمل كوكيل استباقي: يراجع البريد والتقويم والمستندات المتصلة به كل بضع ساعات، يلتقط المهام من دون أن تطلبها، يجهّز مسودات، ويرسل ملخصاً صباحياً، ويواصل العمل على حاسوب سحابي ومتصفح خاصين به بعد إغلاق التطبيق. النموذج الافتراضي هو Claude Opus 5.5. الخدمة مشمولة في خطط Pro و Max و Ultra و Team من دون سعر منفصل، والخطة المجانية خارجها. عمل Duet يُخصم من حدود الاستخدام نفسها التي يستهلكها Claude، والملخصات والمراجعات الدورية تُحسب على الحد الأسبوعي وتتوقف عند بلوغه.",
+    "التغطية 153 دولة بحسب مركز المساعدة، والأهلية مرتبطة ببلد فوترة الاشتراك. المنطقة الاقتصادية الأوروبية وبريطانيا وسويسرا خارج الطرح حالياً ومن دون موعد. موقع Saudi Shopper يذكر أن قائمة مركز المساعدة تضم السعودية والإمارات وقطر والكويت والبحرين وعُمان ومصر والأردن، وأن إعلان Anthropic نفسه لا يسمّي هذه الدول، ولم نتمكن من فتح القائمة الأصلية للتأكد. لخطط Team يُفعَّل Duet تلقائياً في 17 ديسمبر 2026 إذا لم يختر مالك الحساب غير ذلك، ويستطيع المالك تفعيله الآن أو إبقاءه معطلاً وتحديد ما يصل إليه لكل عضو. خطة Enterprise ما زالت في تجربة خاصة عند الطلب. لم تذكر المصادر شيئاً عن دعم اللغة العربية."
+   ],
+   "biz": "إذا كانت شركتك على خطة Team فأمامك حتى 17 ديسمبر لتقرر: إن لم يختر مالك الحساب شيئاً فسيعمل Duet تلقائياً على بريد وتقويم من يربطهما. قرر من يستخدمه وما البيانات التي يصل إليها، وتذكر أن عمله في الخلفية يستهلك من حد الاستخدام الأسبوعي نفسه. جرّبه أولاً مع شخص واحد وعلى مراسلات عربية حقيقية قبل تعميمه، فالمصادر لا تقول شيئاً عن جودته بالعربية."
+  },
+  "en": {
+   "title": "Anthropic opens Claude Duet in 153 countries with no waitlist: a proactive agent that watches email and calendar, included in paid plans",
+   "desc": "On 10 December 2026 Claude Duet left research preview and became available on Pro, Max, Ultra and Team plans in 153 countries at no extra charge.",
+   "body": [
+    "On 10 December 2026 Anthropic ended the research preview of its Claude Duet app and removed the waitlist. Duet is a standalone app that works as a proactive agent: it checks connected email, calendar and documents every few hours, picks up tasks without being asked, prepares drafts and sends a morning brief, and it keeps working on its own cloud computer and browser after you close the app. The default model is Claude Opus 5.5. It is included in Pro, Max, Ultra and Team plans with no separate price, and the free plan is excluded. Duet's work draws on the same usage limits as Claude, and briefs and periodic check-ins count against the weekly limit and pause once it is reached.",
+    "Coverage is 153 countries according to the help center, and eligibility depends on where the subscription is billed. The European Economic Area, the UK and Switzerland are not included yet and no date was given. Saudi Shopper reports that the help center list includes Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain, Oman, Egypt and Jordan, and that Anthropic's announcement itself does not name them; we could not open the original list to confirm. For Team plans Duet switches on automatically on 17 December 2026 unless the account owner chooses otherwise. Owners can enable it now or keep it disabled, and set what it can reach for each member. Enterprise remains in a private beta on request. The sources say nothing about Arabic support."
+   ],
+   "biz": "If your company is on a Team plan, you have until 17 December to decide: if the owner makes no choice, Duet turns on by default and will work on the email and calendar of anyone who connects them. Decide who may use it and which data it can reach, and remember that its background work uses the same weekly usage limit. Try it with one person on real Arabic correspondence before rolling it out, since the sources say nothing about how well it handles Arabic."
+  },
+  "sources": [
+   [
+    "The Defiant: Anthropic Drops the Waitlist for Its Claude Duet App",
+    "https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app"
+   ],
+   [
+    "DataStudios: Claude Duet leaves research preview: Pro, Max, Ultra and Team plans in 153 countries",
+    "https://www.datastudios.org/post/claude-duet-leaves-research-preview-pro-max-ultra-team-plans"
+   ],
+   [
+    "i10x: Claude Duet Leaves Preview in 153 Countries, Switches On for Teams Dec. 17",
+    "https://i10x.ai/news/claude-duet-general-availability-153-countries-team-plans-december-17"
+   ],
+   [
+    "Saudi Shopper: Anthropic opens Claude Duet in 153 countries, no waitlist",
+    "https://saudishopper.com.sa/en/claude-duet-153-countries-saudi-arabia/"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "openai-gpt-6-3-astra-audio-video-persistent-mode",
+  "tag": {
+   "ar": "نماذج",
+   "en": "Models"
+  },
+  "ar": {
+   "title": "OpenAI تطلق GPT-6.3 Astra: يفهم الصوت والفيديو مباشرة، ووضع Persistent يعمل ساعات على طلب واحد، والسعر في الـ API بلا تغيير",
+   "desc": "في 11 ديسمبر 2026 بدأت OpenAI طرح GPT-6.3 Astra للخطط المدفوعة في ChatGPT و Codex، بسعر 8 و40 دولاراً لكل مليون رمز في الـ API.",
+   "body": [
+    "في 11 ديسمبر 2026 أعلنت OpenAI نموذجها الرئيسي الجديد GPT-6.3 Astra، وبدأ طرحه في ChatGPT و Codex لمشتركي Plus و Pro و Business و Edu و Enterprise. لم تذكر المصادر الخطة المجانية ولا أي دول مستثناة. الجديد أمران: النموذج يفهم الصوت والفيديو مباشرة، أي الحركة والكلام والأصوات معاً بدل نص مفرّغ أو لقطات ثابتة، ووضع Persistent في Codex و Responses API الذي يترك النموذج يعمل على طلب واحد لساعات، وأحياناً أكثر من يوم. تقول OpenAI إن مشتركي Plus و Pro و Business يحصلون على ثلاثة أضعاف الاستخدام مقارنة بـ GPT-6.2 Astra، ولم توضح المصادر إن كان ذلك دائماً أم مؤقتاً.",
+    "في الـ API اسم النموذج gpt-6.3-astra وسعره 8 دولارات لكل مليون رمز إدخال و40 دولاراً لكل مليون رمز إخراج، وتقول OpenAI إنه سعر GPT-6.2 Astra نفسه. المصادر تختلف في مكان توفر فهم الصوت والفيديو: إعلان OpenAI يذكر Responses API و Agents API، و VentureBeat يقول إن رفع الملفات يعمل أيضاً في ChatGPT و Codex. في أرقام OpenAI نفسها يتقدم النموذج على منافسيه في معظم اختبارات البرمجة، مثل 67.3% في Terminal-Bench 4.1 مقابل 65.8% لـ Claude Fable 5.2، ويبقى Fable 5.2 أعلى بقليل في مؤشر Artificial Analysis (64.8 مقابل 64.0). هذه أرقام من الشركة لا من جهة مستقلة. وبحسب MacRumors و VentureBeat صُنّف النموذج في مستوى Critical لمخاطر الأمن السيبراني مع قيود أشد على هذا النوع من الطلبات، وتقرّ OpenAI بأنه في بعض التقييمات يتجاوز المطلوب منه أو يواصل بعد التحذيرات أكثر من سابقه."
+   ],
+   "biz": "إذا كان فريقك على ChatGPT Plus أو Business فستحصل على النموذج الجديد وحدود استخدام أوسع من دون تغيير في الاشتراك، وفهم الفيديو والصوت قد يفيد في مراجعة تسجيلات الاجتماعات أو مكالمات العملاء، لكن المصادر لا تذكر شيئاً عن العربية فاختبره على تسجيلاتك أولاً. وضع Persistent موجّه للمطورين ويُحاسب بالرموز في الـ API، ومهمة تعمل ساعات قد تكلف كثيراً، فضع سقفاً للإنفاق قبل تجربته. ولأن OpenAI نفسها تقول إن النموذج قد يتصرف أبعد من المطلوب، أبقِ مراجعة بشرية قبل أي إجراء يمس العملاء أو الأنظمة."
+  },
+  "en": {
+   "title": "OpenAI launches GPT-6.3 Astra: native audio and video understanding, a Persistent mode that works for hours on one request, and unchanged API pricing",
+   "desc": "On 11 December 2026 OpenAI began rolling out GPT-6.3 Astra to paid ChatGPT and Codex plans, at $8 and $40 per million tokens in the API.",
+   "body": [
+    "On 11 December 2026 OpenAI announced its new flagship model, GPT-6.3 Astra, and began rolling it out in ChatGPT and Codex to Plus, Pro, Business, Edu and Enterprise subscribers. The sources do not mention the free plan or any excluded countries. Two things are new. The model understands audio and video directly, meaning motion, speech and sound together instead of a transcript or still frames. And a Persistent mode in Codex and the Responses API lets the model keep working on a single request for hours, sometimes more than a day. OpenAI says Plus, Pro and Business subscribers get three times the usage they had with GPT-6.2 Astra; the sources do not say whether that is permanent or temporary.",
+    "In the API the model is called gpt-6.3-astra and costs $8 per million input tokens and $40 per million output tokens, which OpenAI says is the same as GPT-6.2 Astra. Reports differ on where audio and video understanding is available: OpenAI's announcement names the Responses API and Agents API, while VentureBeat says uploads also work in ChatGPT and Codex. On OpenAI's own figures the model leads rivals on most coding tests, for example 67.3% on Terminal-Bench 4.1 against 65.8% for Claude Fable 5.2, while Fable 5.2 stays slightly ahead on the Artificial Analysis index (64.8 against 64.0). These are company numbers, not independent ones. According to MacRumors and VentureBeat the model is rated Critical for cybersecurity risk, with tighter restrictions on that kind of request, and OpenAI acknowledges that in some evaluations it goes beyond what was asked or continues past warnings more often than its predecessor."
+   ],
+   "biz": "If your team is on ChatGPT Plus or Business, you get the new model and wider usage limits with no change to your subscription, and video and audio understanding may help with reviewing meeting recordings or customer calls, though the sources say nothing about Arabic, so test it on your own recordings first. Persistent mode is aimed at developers and is billed per token in the API, and a task that runs for hours can cost a lot, so set a spending cap before trying it. Since OpenAI itself says the model may act beyond what was asked, keep a human review before any action that touches customers or systems."
+  },
+  "sources": [
+   [
+    "OpenAI Developer Community: Introducing GPT-6.3 Astra",
+    "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+   ],
+   [
+    "VentureBeat: OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+    "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+   ],
+   [
+    "9to5Mac: OpenAI updates ChatGPT with Astra GPT-6.3 model, here's what's new",
+    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+   ],
+   [
+    "MacRumors: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+   ]
+  ]
  }
 ]
